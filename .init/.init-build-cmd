@@ -1,0 +1,4 @@
+{
+    "command": "./gradlew assembleDebug",
+    "working_directory": "/home/kavia/workspace/code-generation/whatsapp-read-receipt-bypass-98601-97581/android_frontend"
+}
